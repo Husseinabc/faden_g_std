@@ -1,0 +1,6 @@
+{
+  "name": "AI Traffic Monitoring Dashboard",
+  "description": "An advanced AI-powered traffic monitoring dashboard for real-time tracking, metrics comparison, and performance rankings of advertising hoardings (billboards).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
